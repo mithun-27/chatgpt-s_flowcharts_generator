@@ -382,6 +382,7 @@ function cleanIo(value: string): string {
 }
 
 export function extractIo(text: string): { inputs: string[]; outputs: string[] } {
+  // Extracts input/output phrases using action-verb patterns from the narrative text.
   const inputs = new Set<string>();
   const outputs = new Set<string>();
   for (const match of text.matchAll(INPUT_PATTERN)) {
